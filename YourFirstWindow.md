@@ -11,7 +11,9 @@ Try running the code now to see if you get any errors while importing. If you do
 Now you have to make the class with the main game loop. We have to make sure that you inherit from the App class.
 
 ```py
-class Game(tde.app.App):
+from ThreeDEngine.app import App
+
+class Game(App):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         # Make sure you declare any class variables before the super().__init__() function
