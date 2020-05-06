@@ -1,6 +1,6 @@
 ## Now you will learn to set up the Engine and make your first game window.
 
-To use the feature of the ThreeDEngine, you must import it. Copy the ThreeDEngine Folder to your project folder before importing it.
+To use the features of the ThreeDEngine, you must import it. Copy the ThreeDEngine Folder to your project folder before importing it.
 
 ```py
 import ThreeDEngine as tde
