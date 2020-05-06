@@ -26,3 +26,9 @@ class Game(App):
         # any code for rendering objects
         pass
 ```
+
+Now we have to initialize the Game class to start our game. The first two arguments are the window size and the third argument is the window's title.
+```py
+if __name__ == "__main__":
+   game = Game(1024, 720, "My first 3D game")
+```
