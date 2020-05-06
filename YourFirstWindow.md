@@ -32,3 +32,5 @@ Now we have to initialize the Game class to start our game. The first two argume
 if __name__ == "__main__":
    game = Game(1024, 720, "My first 3D game")
 ```
+
+Congrats! You just made your first window with the ThreeDEngine.
