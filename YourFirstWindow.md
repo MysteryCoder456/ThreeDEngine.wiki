@@ -8,7 +8,7 @@ import ThreeDEngine as tde
 
 Try running the code now to see if you get any errors while importing. If you do not get any errors, then you can continue.
 
-Now you have to make the class with the main game loop. We have to make sure that inherit from the App class.
+Now you have to make the class with the main game loop. We have to make sure that you inherit from the App class.
 
 ```py
 class Game(tde.app.App):
