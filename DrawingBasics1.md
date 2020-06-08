@@ -8,7 +8,13 @@ from ThreeDEngine import draw
 ```
 The `ThreeDEngine.draw` module contains the functions to draw basic shapes.
 
-To draw a cube at a certain coordinate of a certain size, you can use the `draw.cube()` function. The first argument is the position of the bottom left corner, the second is the size of the cube, third is the color (in tuple), and the last optional argument is whether you want to only outline the cube.
+To draw a cube at a certain coordinate of a certain size, you can use the `draw.cube()` function. The arguments you can give to the function are:
+
+1. Position of the bottom left corner.
+2. The size of the cube
+3. The RGB color (as a tuple)
+4. Outline the cube or not. (Optional)
+
 ```py
 # Be sure to import the glm module for vec3's and vec2's
 draw.cube(vec3(25, -25, 20), vec3(50, 50, 50), (0, 255, 0), True)
